@@ -1,0 +1,6 @@
+{
+  "name": "PAPERVAULT",
+  "description": "Every Paper. One Place. An Andhra Pradesh-focused educational question paper discovery platform for School, Intermediate, Degree, Engineering, Diploma, and Postgraduate students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
